@@ -5,7 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Work | Bazzano Technologies Inc</title>
-    <meta name="description" content="Selected client work and independent research from Bazzano Technologies Inc — quantitative systems, data pipelines, and machine learning.">
+    <meta name="description" content="Selected client work and independent research from Bazzano Technologies Inc: production AI agents, AI infrastructure, data pipelines, and quantitative systems.">
     <meta property="og:title" content="Work | Bazzano Technologies Inc">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
             <li><a href="work.html" class="nav-link active">Work</a></li>
             <li><a href="about.html" class="nav-link">About</a></li>
             <li><a href="contact.html" class="nav-link">Contact</a></li>
-            <li><a href="josh.html" class="nav-link" style="font-size:0.82rem;">Portfolio</a></li>
+            <li><a href="https://joshbazzano.com" class="nav-link" style="font-size:0.82rem;">Founder</a></li>
             <li><a href="https://calendly.com/josh-bazzanotech/30min" target="_blank" class="btn btn-primary" style="font-size:0.82rem;padding:0.5rem 1rem;">Book a Call</a></li>
         </ul>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
@@ -50,7 +50,7 @@
         <span class="section-label">Portfolio</span>
         <h1>Selected Work</h1>
         <p>Selected client work and independent research. Details available upon request.</p>
-        <p class="work-note">Methodology for live trading systems is proprietary and not publicly disclosed.</p>
+        <p class="work-note">Client names are withheld. Methodology for live trading systems is proprietary.</p>
     </div>
 
     <!-- Featured Case Study -->
@@ -64,70 +64,65 @@
         <div class="case-study-card animate-on-scroll">
             <span class="case-study-badge">&#9733; Featured Engagement</span>
             <div class="work-tags" style="margin-bottom:1rem;">
-                <span class="work-tag">Quantitative Modeling</span>
-                <span class="work-tag">Automation</span>
-                <span class="work-tag">PostgreSQL</span>
-                <span class="work-tag">Data Pipeline</span>
-                <span class="work-tag">Backtesting</span>
+                <span class="work-tag">AI Agents</span>
+                <span class="work-tag">Text-to-SQL</span>
+                <span class="work-tag">RAG</span>
+                <span class="work-tag">LLM Evals</span>
+                <span class="work-tag">AWS</span>
+                <span class="work-tag">OpenTelemetry</span>
             </div>
-            <h2>NFL Quantitative Betting System</h2>
+            <h2>Embedded AI Engineering for a Live-Event Market Maker</h2>
 
             <div class="case-study-section">
                 <h4>The Problem</h4>
-                <p>Manual signal generation across data prep, model runs, and line-shopping across 8 books was consuming 4+ hours per week. Not scalable, not sustainable, and not repeatable.</p>
+                <p>A data-driven ticket market maker ran much of its operations by hand. One operations team carried about 800 hours a month of manual work: accepting ticket transfers, filing disputes, and chasing missing purchase orders. Analysts had no systematic view of risk across live inventory, and finance could not tie costs back to statements.</p>
             </div>
 
             <div class="case-study-section">
                 <h4>The Approach</h4>
-                <p>Built a quantitative model combining multiple independent algorithms&mdash;each with different logic, different data sources, and different blind spots&mdash;so model failures don't compound, they cancel. Validated manually over a live test window before rebuilding as automated infrastructure. No capital was put at scale until edge was statistically confirmed.</p>
+                <p>We embedded with the operations, revenue, and finance teams and turned loosely stated goals into specifications and shipped services. Two agents went from first exploration to production: a market-risk agent that scans live inventory, pricing, and sales and posts what needs attention to Slack, and an operations agent with multi-model routing, text-to-SQL over PostgreSQL and Snowflake, and retrieval grounded in a knowledge graph of operating procedures, so it cites a source or declines. Anything irreversible waits for a person to approve it.</p>
             </div>
 
             <div class="case-study-section">
                 <h4>The Results</h4>
                 <div class="stats-row">
                     <div class="stat-item">
-                        <span class="stat-value">74</span>
-                        <span class="stat-label">Live Bets (Wk 2&ndash;8, 2024)</span>
+                        <span class="stat-value">2</span>
+                        <span class="stat-label">Agents in Daily Use</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-value">64.9%</span>
-                        <span class="stat-label">Win Rate (BE: 52.4%)</span>
+                        <span class="stat-value">$112.8K</span>
+                        <span class="stat-label">Under-Booked Costs Surfaced</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-value">+11.61u</span>
-                        <span class="stat-label">Units Profit</span>
+                        <span class="stat-value">137,734</span>
+                        <span class="stat-label">Statement Lines Backfilled</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-value">+25.6%</span>
-                        <span class="stat-label">ROI</span>
+                        <span class="stat-value">58</span>
+                        <span class="stat-label">Agent-Built PRs Merged</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-value">75%+</span>
-                        <span class="stat-label">Positive CLV</span>
+                        <span class="stat-value">2 min</span>
+                        <span class="stat-label">Cloud Cutover Outage</span>
                     </div>
                 </div>
             </div>
 
             <div class="case-study-section">
-                <h4>The Rebuild</h4>
-                <p>After proving the edge, rebuilt from scratch as production infrastructure:</p>
+                <h4>What Sits Underneath</h4>
+                <p>The agents are the visible part. Most of the work is what keeps them dependable:</p>
                 <div class="rebuild-list" style="margin-top:0.75rem;">
-                    <span class="rebuild-item">Automated data pipeline with live ingestion</span>
-                    <span class="rebuild-item">PostgreSQL database with full schema versioning</span>
-                    <span class="rebuild-item">Rigorous backtesting across historical seasons</span>
-                    <span class="rebuild-item">Dashboards for visualization &amp; model monitoring</span>
-                    <span class="rebuild-item">Automated line scraping + EV alerting</span>
-                    <span class="rebuild-item">Full test coverage across every layer</span>
+                    <span class="rebuild-item">Trajectory evaluation against golden queries</span>
+                    <span class="rebuild-item">OpenTelemetry tracing of every session and tool call</span>
+                    <span class="rebuild-item">Least-privilege access, audit trails &amp; approval gates</span>
+                    <span class="rebuild-item">AWS infrastructure declared in Terraform and Terragrunt</span>
+                    <span class="rebuild-item">A GCP-to-AWS migration after a 29-hour shadow run</span>
+                    <span class="rebuild-item">Alerts and runbooks added after each incident</span>
                 </div>
-                <p style="margin-top:1rem; color:var(--success); font-weight:600;">What took 4 hours/week now runs in minutes.</p>
             </div>
 
-            <div class="case-study-section">
-                <h4>Roadmap</h4>
-                <p>Architecture built to scale to NCAA Football, NCAA Basketball, and NBA. Future product: direct signal access for qualified clients.</p>
-            </div>
-
-            <p class="proprietary-note">The underlying model methodology is proprietary and not disclosed. Results are from a live test window, not backtested simulations.</p>
+            <p class="proprietary-note">Client name withheld. Figures are from the live engagement, measured against a baseline taken before each change shipped.</p>
         </div>
     </div>
 
@@ -140,6 +135,39 @@
         </div>
 
         <div class="work-grid" style="grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:1.25rem;">
+
+            <div class="work-card animate-on-scroll">
+                <h3>Agentic Software Factory</h3>
+                <div class="work-tags">
+                    <span class="work-tag">Claude Code</span>
+                    <span class="work-tag">CI/CD</span>
+                    <span class="work-tag">AWS Fargate</span>
+                    <span class="work-tag">Terraform</span>
+                </div>
+                <p>A delivery loop in which AI agents take a ticket through build, test gates, independent verification, pull request, deploy, and post-merge checks. 58 agent-built pull requests merged to production, 50 passing an independent verifier, at 3 to 9 cents of compute per ticket.</p>
+            </div>
+
+            <div class="work-card animate-on-scroll">
+                <h3>Open-Weight vs. Frontier Model Benchmark</h3>
+                <div class="work-tags">
+                    <span class="work-tag">vLLM</span>
+                    <span class="work-tag">llama.cpp</span>
+                    <span class="work-tag">NVIDIA GPUs</span>
+                    <span class="work-tag">Evals</span>
+                </div>
+                <p>16 recorded experiments serving open-weight models for production coding work. A hybrid setup finished a ticket in 28 minutes for $4.18, against 54 minutes and $4.26 for the all-frontier baseline. The remaining quality gap is documented, not hidden.</p>
+            </div>
+
+            <div class="work-card animate-on-scroll">
+                <h3>NFL Quantitative Betting System</h3>
+                <div class="work-tags">
+                    <span class="work-tag">Quantitative Modeling</span>
+                    <span class="work-tag">PostgreSQL</span>
+                    <span class="work-tag">Backtesting</span>
+                    <span class="work-tag">Automation</span>
+                </div>
+                <p>A statistically validated betting model, proven by hand over a live test window (74 bets, 64.9% win rate, +25.6% ROI), then rebuilt as automated infrastructure with live data ingestion, backtesting, and alerting. Four hours a week of manual work now runs in minutes.</p>
+            </div>
 
             <div class="work-card animate-on-scroll">
                 <h3>Real-Time Market Data Infrastructure</h3>
@@ -231,6 +259,9 @@
                     <a href="work.html">Work</a>
                     <a href="about.html">About</a>
                     <a href="contact.html">Contact</a>
+                    <a href="https://joshbazzano.com">Founder</a>
+                    <a href="https://www.linkedin.com/in/josh-bazzano/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/Joshbazz" target="_blank" rel="noopener">GitHub</a>
                 </nav>
             </div>
             <div class="footer-bottom">

@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Josh Bazzano | Quantitative Analyst & Researcher</title>
-    <meta name="description" content="Quantitative Analyst specializing in algorithmic trading, statistical modeling, machine learning, and data-driven research. Expert in Python, SQL, and financial modeling.">
+    <title>Josh Bazzano | AI Engineer</title>
+    <link rel="canonical" href="https://joshbazzano.com/">
+    <meta name="description" content="Josh Bazzano is an AI engineer in New York. He builds and runs production AI agents and the infrastructure under them, with a background in trading and quantitative research.">
     <meta name="keywords" content="Quantitative Analyst, Quantitative Researcher, Algorithmic Trading, Machine Learning, Python, SQL, Statistical Modeling, Data Science, Financial Modeling, Deep Learning">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +33,7 @@
             <li><a href="#education" class="nav-link">Education</a></li>
             <li><a href="#contact" class="nav-link">Contact</a></li>
             <li><a href="projects.html" class="btn btn-outline">All Projects</a></li>
-            <li><a href="index.html" class="btn btn-outline">&#8592; Bazzano Technologies</a></li>
+            <li><a href="https://bazzanotech.com" class="btn btn-outline">Bazzano Technologies &#8594;</a></li>
         </ul>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
             <div class="theme-toggle-knob">
@@ -59,27 +60,26 @@
                 <span class="hero-name">Josh Bazzano</span>
             </h1>
             <h2 class="hero-subtitle">
-                <span class="gradient-text">Quantitative Analyst</span> &
-                <span class="gradient-text">Researcher</span>
+                <span class="gradient-text">AI Engineer</span>
             </h2>
             <p class="hero-description">
-                I transform complex quantitative insights into scalable, revenue-generating
-                decision systems. Specializing in <strong>algorithmic trading</strong>,
-                <strong>statistical modeling</strong>, and <strong>machine learning</strong>.
+                I build and run <strong>production AI agents</strong> and the
+                <strong>infrastructure and evaluation</strong> under them. Before that: five years in
+                <strong>trading and quantitative research</strong>.
             </p>
 
             <div class="hero-metrics">
                 <div class="metric glass-card">
+                    <span class="metric-value">4,100+</span>
+                    <span class="metric-label">Pull Requests Merged in 2026</span>
+                </div>
+                <div class="metric glass-card">
+                    <span class="metric-value">2</span>
+                    <span class="metric-label">Production AI Agents</span>
+                </div>
+                <div class="metric glass-card">
                     <span class="metric-value">$1.1M+</span>
-                    <span class="metric-label">Revenue Generated</span>
-                </div>
-                <div class="metric glass-card">
-                    <span class="metric-value">300%</span>
-                    <span class="metric-label">Portfolio Growth</span>
-                </div>
-                <div class="metric glass-card">
-                    <span class="metric-value">15+</span>
-                    <span class="metric-label">Markets Analyzed</span>
+                    <span class="metric-label">Trading Revenue</span>
                 </div>
             </div>
 
@@ -98,17 +98,17 @@
                     <div class="window-dots">
                         <span></span><span></span><span></span>
                     </div>
-                    <span class="window-title">strategy.py</span>
+                    <span class="window-title">agent.py</span>
                 </div>
-                <pre class="code-content"><code><span class="code-keyword">class</span> <span class="code-class">QuantStrategy</span>:
+                <pre class="code-content"><code><span class="code-keyword">class</span> <span class="code-class">OpsAgent</span>:
     <span class="code-keyword">def</span> <span class="code-function">__init__</span>(self):
-        self.models = [<span class="code-string">"LSTM"</span>, <span class="code-string">"XGBoost"</span>]
-        self.markets = <span class="code-number">15</span>
-        self.revenue = <span class="code-string">"$1.1M+"</span>
+        self.tools = [<span class="code-string">"text_to_sql"</span>, <span class="code-string">"rag"</span>]
+        self.approval = <span class="code-string">"human_in_loop"</span>
+        self.traced = <span class="code-keyword">True</span>
 
-    <span class="code-keyword">def</span> <span class="code-function">execute</span>(self, data):
-        signals = self.predict(data)
-        <span class="code-keyword">return</span> self.optimize(signals)</code></pre>
+    <span class="code-keyword">def</span> <span class="code-function">answer</span>(self, question):
+        plan = self.route(question)
+        <span class="code-keyword">return</span> self.cite_or_decline(plan)</code></pre>
             </div>
         </div>
 
@@ -129,14 +129,16 @@
         <div class="about-grid">
             <div class="about-content">
                 <p class="about-lead">
-                    I'm a <strong>Quantitative Analyst</strong> and <strong>Researcher</strong> based in
-                    <span class="highlight">New York, NY</span>, building systems that transform complex
-                    quantitative insights into scalable, revenue-generating decision engines.
+                    I'm an <strong>AI engineer</strong> based in
+                    <span class="highlight">New York, NY</span>. I build software factories and production
+                    agents: systems where AI plans, writes, tests, ships, and operates software, with people
+                    setting direction and signing off.
                 </p>
                 <p>
-                    Equally fluent in traditional financial analysis and modern ML methodologies,
-                    I leverage Python-based analytics, SQL-driven data pipelines, and deep learning
-                    techniques to design market-facing strategies under real-world constraints.
+                    Through <a href="https://bazzanotech.com">Bazzano Technologies</a> I work embedded with a
+                    live-event market maker. I started there on the quantitative side and moved into building
+                    the platform: two agents the business uses every day, the AWS infrastructure under them,
+                    and the evaluation that shows whether a change helped.
                 </p>
 
                 <div class="about-highlight glass-card">
@@ -144,38 +146,43 @@
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
                     </div>
                     <p>
-                        Hands-on experience across <strong>institutional trading</strong>, <strong>portfolio construction</strong>,
-                        <strong>pricing optimization</strong>, and <strong>research automation</strong>.
+                        Hands-on across <strong>AI agents</strong>, <strong>LLM evaluation</strong>,
+                        <strong>cloud infrastructure</strong>, and, before that, <strong>institutional trading</strong>
+                        and <strong>quantitative research</strong>.
                     </p>
                 </div>
 
                 <div class="skills-section">
                     <div class="skill-category">
-                        <h4>Technical Stack</h4>
+                        <h4>AI &amp; Infrastructure</h4>
                         <div class="skill-tags">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">Pandas</span>
-                            <span class="skill-tag">NumPy</span>
-                            <span class="skill-tag">TensorFlow</span>
-                            <span class="skill-tag">Keras</span>
-                            <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">PostgreSQL</span>
-                            <span class="skill-tag">Snowflake</span>
+                            <span class="skill-tag">Claude API</span>
+                            <span class="skill-tag">Claude Code</span>
+                            <span class="skill-tag">MCP</span>
+                            <span class="skill-tag">AI Agents</span>
+                            <span class="skill-tag">RAG</span>
+                            <span class="skill-tag">Text-to-SQL</span>
+                            <span class="skill-tag">LLM Evals</span>
+                            <span class="skill-tag">OpenTelemetry</span>
                             <span class="skill-tag">AWS</span>
-                            <span class="skill-tag">Optuna</span>
+                            <span class="skill-tag">Terraform</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">vLLM</span>
                         </div>
                     </div>
                     <div class="skill-category">
-                        <h4>Expertise</h4>
+                        <h4>Languages, Data &amp; Quant</h4>
                         <div class="skill-tags">
-                            <span class="skill-tag">Algorithmic Trading</span>
-                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">Snowflake</span>
+                            <span class="skill-tag">Dagster</span>
+                            <span class="skill-tag">dbt</span>
                             <span class="skill-tag">Statistical Modeling</span>
-                            <span class="skill-tag">Risk Management</span>
-                            <span class="skill-tag">Time Series</span>
-                            <span class="skill-tag">Deep Learning</span>
                             <span class="skill-tag">Backtesting</span>
-                            <span class="skill-tag">Portfolio Construction</span>
+                            <span class="skill-tag">Risk Management</span>
+                            <span class="skill-tag">TensorFlow</span>
                         </div>
                     </div>
                 </div>
@@ -204,7 +211,7 @@
 
                     <div class="profile-info">
                         <h3>Josh Bazzano</h3>
-                        <p>Quantitative Analyst</p>
+                        <p>AI Engineer</p>
                     </div>
                     <div class="profile-stats">
                         <div class="profile-stat">
@@ -216,8 +223,8 @@
                             <span class="stat-text">Companies</span>
                         </div>
                         <div class="profile-stat">
-                            <span class="stat-num">3</span>
-                            <span class="stat-text">Degrees</span>
+                            <span class="stat-num">16</span>
+                            <span class="stat-text">Repos Shipped To</span>
                         </div>
                     </div>
                 </div>
@@ -230,35 +237,35 @@
         <div class="highlights-grid">
             <div class="highlight-card glass-card">
                 <div class="highlight-icon gradient-bg">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M22 2 11 13"/><path d="m15 2 7 0 0 7"/></svg>
+                </div>
+                <div class="highlight-value">58</div>
+                <div class="highlight-label">Agent-Built PRs Merged</div>
+                <p class="highlight-desc">A software factory where AI agents take a ticket from build to deploy, 50 passing an independent verifier</p>
+            </div>
+            <div class="highlight-card glass-card">
+                <div class="highlight-icon gradient-bg">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                 </div>
-                <div class="highlight-value">$1.1M+</div>
-                <div class="highlight-label">Revenue at Seatsnob</div>
-                <p class="highlight-desc">Generated through data-driven trade selection achieving 35% profit margin</p>
+                <div class="highlight-value">$112.8K</div>
+                <div class="highlight-label">Costs Surfaced</div>
+                <p class="highlight-desc">Under-booked costs found for finance from 137,734 backfilled statement lines</p>
             </div>
             <div class="highlight-card glass-card">
                 <div class="highlight-icon gradient-bg">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/></svg>
                 </div>
-                <div class="highlight-value">300%</div>
-                <div class="highlight-label">Portfolio Growth</div>
-                <p class="highlight-desc">Scaled crypto lending portfolio from $60M to $180M at TradeStation</p>
+                <div class="highlight-value">$1.1M+</div>
+                <div class="highlight-label">Revenue at Seatsnob</div>
+                <p class="highlight-desc">Trading a personal ticket portfolio at a 35% profit margin</p>
             </div>
             <div class="highlight-card glass-card">
                 <div class="highlight-icon gradient-bg">
                     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
                 </div>
-                <div class="highlight-value">15</div>
-                <div class="highlight-label">Volatility Models</div>
-                <p class="highlight-desc">Built implied volatility models across commodity, currency & index futures</p>
-            </div>
-            <div class="highlight-card glass-card">
-                <div class="highlight-icon gradient-bg">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
-                </div>
-                <div class="highlight-value">120pg</div>
-                <div class="highlight-label">Research Report</div>
-                <p class="highlight-desc">Authored NFL ticket market analysis with 1K+ visualizations</p>
+                <div class="highlight-value">300%</div>
+                <div class="highlight-label">Portfolio Growth</div>
+                <p class="highlight-desc">Helped scale a crypto lending portfolio from $60M to $180M at TradeStation</p>
             </div>
         </div>
     </section>
@@ -280,19 +287,44 @@
                 <div class="timeline-content glass-card">
                     <div class="timeline-header">
                         <div class="timeline-info">
-                            <h3>Quantitative Analyst</h3>
-                            <div class="company">Intune Analytics <span class="location">Remote</span></div>
+                            <h3>AI Infrastructure Engineer</h3>
+                            <div class="company">Bazzano Technologies &middot; contract with Intune Analytics <span class="location">Remote</span></div>
                         </div>
-                        <span class="timeline-date">Aug 2024 - Present</span>
+                        <span class="timeline-date">Apr 2026 - Present</span>
                     </div>
                     <ul class="timeline-points">
-                        <li>Conduct quantitative research supporting live market-making ticket strategy using Python automation and SQL data extraction</li>
-                        <li>Designed relative value pricing strategy enhancing bid-offer decision quality across high-volume datasets</li>
-                        <li>Authored 120-page research report on NFL ticket market with 1K+ visualizations and probabilistic modeling</li>
-                        <li>Partner with Revenue and Data teams translating quantitative findings into business-oriented tools</li>
+                        <li>Took two AI agents from exploration to production: a market-risk agent and an operations agent with multi-model routing, text-to-SQL, and retrieval grounded in a knowledge graph of procedures</li>
+                        <li>Automated ticket-transfer acceptance, dispute filing, and missing-purchase-order detection for an operations team carrying about 800 hours a month of manual work</li>
+                        <li>Designed and operate a software factory: AI agents take a ticket through build, test gates, independent verification, pull request, and deploy</li>
+                        <li>Led the GCP-to-AWS migration of the agent fleet, cutting over the live pricing agent with a 2-minute outage</li>
+                        <li>Instrumented every agent session and tool call with OpenTelemetry; first responder for the automation fleet</li>
                     </ul>
                     <div class="timeline-tags">
-                        <span>Python</span><span>SQL</span><span>Statistical Modeling</span><span>Pricing Optimization</span>
+                        <span>Claude API</span><span>Python</span><span>AWS</span><span>Terraform</span><span>LLM Evals</span><span>OpenTelemetry</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-line"></div>
+                </div>
+                <div class="timeline-content glass-card">
+                    <div class="timeline-header">
+                        <div class="timeline-info">
+                            <h3>Quantitative Analyst</h3>
+                            <div class="company">Bazzano Technologies &middot; contract with Intune Analytics <span class="location">Remote</span></div>
+                        </div>
+                        <span class="timeline-date">Jan 2025 - Apr 2026</span>
+                    </div>
+                    <ul class="timeline-points">
+                        <li>Designed a relative-value pricing strategy improving bid-offer decisions for a live market-making ticket strategy</li>
+                        <li>Authored a 120-page research report on the NFL ticket market with 1K+ visualizations and probabilistic modeling</li>
+                        <li>Served as technical liaison between Revenue and Data teams, turning findings into Snowflake-backed tools and Dagster pipelines</li>
+                    </ul>
+                    <div class="timeline-tags">
+                        <span>Python</span><span>SQL</span><span>Snowflake</span><span>Statistical Modeling</span><span>Pricing</span>
                     </div>
                 </div>
             </div>
@@ -382,6 +414,28 @@
         </div>
 
         <div class="projects-grid">
+            <article class="project-card glass-card">
+                <div class="project-image">
+                    <div class="project-icon-large">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M22 2 11 13"/><path d="m15 2 7 0 0 7"/></svg>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3>Software Factory Carnival</h3>
+                        <div class="project-links">
+                            <a href="https://github.com/Joshbazz/tessl-carnival" target="_blank" aria-label="GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <p>A small browser carnival built to demonstrate a software factory: label an issue and AI agents take it from build to pull request. The public, small-scale version of the delivery loop I run in production.</p>
+                    <div class="project-tags">
+                        <span>AI Agents</span><span>GitHub Actions</span><span>Claude Code</span>
+                    </div>
+                </div>
+            </article>
+
             <!-- ============================================
                  POLYMARKET TRADE COLLECTOR - FEATURED PROJECT
                  ============================================
@@ -599,7 +653,7 @@
             <div class="contact-header">
                 <span class="section-number">05</span>
                 <h2>Let's Connect</h2>
-                <p>I'm actively exploring opportunities in quantitative research, algorithmic trading, and data science. Let's discuss how I can contribute to your team.</p>
+                <p>I'm open to AI engineering and forward deployed roles, and to consulting work through Bazzano Technologies. Let's talk about what you're building.</p>
             </div>
 
             <div class="contact-grid">
@@ -641,7 +695,7 @@
                 <a href="https://github.com/Joshbazz" target="_blank" class="social-link" aria-label="GitHub">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
                 </a>
-                <a href="https://www.linkedin.com/in/josh-b-91935214a/" target="_blank" class="social-link" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/josh-bazzano/" target="_blank" class="social-link" aria-label="LinkedIn">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                 </a>
                 <a href="https://substack.com/@joshbazzano/posts" target="_blank" class="social-link" aria-label="Substack">
@@ -660,7 +714,7 @@
     <footer class="footer">
         <div class="footer-content">
             <p>Designed & Built by Josh Bazzano</p>
-            <p class="footer-sub">Quantitative Analyst & Researcher</p>
+            <p class="footer-sub">AI Engineer &middot; <a href="https://bazzanotech.com">Bazzano Technologies</a> &middot; <a href="https://www.linkedin.com/in/josh-bazzano/">LinkedIn</a> &middot; <a href="https://github.com/Joshbazz">GitHub</a> &middot; <a href="https://x.com/Josh_Bazz">X</a></p>
         </div>
     </footer>
 
