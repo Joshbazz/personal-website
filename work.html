@@ -65,64 +65,41 @@
             <span class="case-study-badge">&#9733; Featured Engagement</span>
             <div class="work-tags" style="margin-bottom:1rem;">
                 <span class="work-tag">AI Agents</span>
-                <span class="work-tag">Text-to-SQL</span>
-                <span class="work-tag">RAG</span>
-                <span class="work-tag">LLM Evals</span>
-                <span class="work-tag">AWS</span>
-                <span class="work-tag">OpenTelemetry</span>
+                <span class="work-tag">Workflow Automation</span>
+                <span class="work-tag">LLM Evaluation</span>
+                <span class="work-tag">Cloud Infrastructure</span>
+                <span class="work-tag">Data Engineering</span>
             </div>
             <h2>Embedded AI Engineering for a Live-Event Market Maker</h2>
 
             <div class="case-study-section">
-                <h4>The Problem</h4>
-                <p>A data-driven ticket market maker ran much of its operations by hand. One operations team carried about 800 hours a month of manual work: accepting ticket transfers, filing disputes, and chasing missing purchase orders. Analysts had no systematic view of risk across live inventory, and finance could not tie costs back to statements.</p>
+                <h4>The Situation</h4>
+                <p>A fast-growing, data-driven market maker had outgrown its manual processes. Operations staff spent roughly 800 hours a month on repetitive back-office work, analysts lacked a systematic view of risk across a large live inventory, and finance had limited visibility into true costs.</p>
             </div>
 
             <div class="case-study-section">
-                <h4>The Approach</h4>
-                <p>We embedded with the operations, revenue, and finance teams and turned loosely stated goals into specifications and shipped services. Two agents went from first exploration to production: a market-risk agent that scans live inventory, pricing, and sales and posts what needs attention to Slack, and an operations agent with multi-model routing, text-to-SQL over PostgreSQL and Snowflake, and retrieval grounded in a knowledge graph of operating procedures, so it cites a source or declines. Anything irreversible waits for a person to approve it.</p>
+                <h4>Our Role</h4>
+                <p>We joined as an embedded engineering partner, working alongside operations, revenue, risk, and finance leadership. We owned the work end to end: framing the problems, designing the systems, building and deploying them, and running them in production.</p>
             </div>
 
             <div class="case-study-section">
-                <h4>The Results</h4>
-                <div class="stats-row">
-                    <div class="stat-item">
-                        <span class="stat-value">2</span>
-                        <span class="stat-label">Agents in Daily Use</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">$112.8K</span>
-                        <span class="stat-label">Under-Booked Costs Surfaced</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">137,734</span>
-                        <span class="stat-label">Statement Lines Backfilled</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">58</span>
-                        <span class="stat-label">Agent-Built PRs Merged</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="stat-value">2 min</span>
-                        <span class="stat-label">Cloud Cutover Outage</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="case-study-section">
-                <h4>What Sits Underneath</h4>
-                <p>The agents are the visible part. Most of the work is what keeps them dependable:</p>
+                <h4>What We Delivered</h4>
                 <div class="rebuild-list" style="margin-top:0.75rem;">
-                    <span class="rebuild-item">Trajectory evaluation against golden queries</span>
-                    <span class="rebuild-item">OpenTelemetry tracing of every session and tool call</span>
-                    <span class="rebuild-item">Least-privilege access, audit trails &amp; approval gates</span>
-                    <span class="rebuild-item">AWS infrastructure declared in Terraform and Terragrunt</span>
-                    <span class="rebuild-item">A GCP-to-AWS migration after a 29-hour shadow run</span>
-                    <span class="rebuild-item">Alerts and runbooks added after each incident</span>
+                    <span class="rebuild-item">AI agents used daily by risk and operations teams</span>
+                    <span class="rebuild-item">Automation of high-volume back-office workflows</span>
+                    <span class="rebuild-item">Financial data reconciliation that exposed hidden costs</span>
+                    <span class="rebuild-item">A full cloud platform migration with near-zero downtime</span>
+                    <span class="rebuild-item">Evaluation, monitoring, and governance for every agent</span>
+                    <span class="rebuild-item">An AI-driven software delivery pipeline</span>
                 </div>
             </div>
 
-            <p class="proprietary-note">Client name withheld. Figures are from the live engagement, measured against a baseline taken before each change shipped.</p>
+            <div class="case-study-section">
+                <h4>The Outcome</h4>
+                <p>Work that once depended on manual effort now runs continuously with human oversight where it matters. Leadership has a clearer picture of risk and cost, the engineering function ships far more than its headcount suggests, and the engagement has expanded in scope year over year.</p>
+            </div>
+
+            <p class="proprietary-note">Client name and specifics withheld. Details available under NDA.</p>
         </div>
     </div>
 
@@ -130,105 +107,100 @@
     <div class="section" style="padding-top:1rem;">
         <div class="section-header">
             <span class="section-number">02</span>
-            <h2 class="section-title">Other Engagements</h2>
+            <h2 class="section-title">Selected Engagements</h2>
             <div class="section-line"></div>
         </div>
 
         <div class="work-grid" style="grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:1.25rem;">
 
             <div class="work-card animate-on-scroll">
-                <h3>Agentic Software Factory</h3>
+                <h3>AI-Driven Software Delivery</h3>
                 <div class="work-tags">
-                    <span class="work-tag">Claude Code</span>
+                    <span class="work-tag">AI Coding Agents</span>
                     <span class="work-tag">CI/CD</span>
-                    <span class="work-tag">AWS Fargate</span>
-                    <span class="work-tag">Terraform</span>
+                    <span class="work-tag">Cloud</span>
                 </div>
-                <p>A delivery loop in which AI agents take a ticket through build, test gates, independent verification, pull request, deploy, and post-merge checks. 58 agent-built pull requests merged to production, 50 passing an independent verifier, at 3 to 9 cents of compute per ticket.</p>
+                <p>Designed and operate a delivery system in which AI agents carry engineering work from ticket to production, with automated testing and independent review built in. It lets a small team sustain the output of a much larger one.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>Open-Weight vs. Frontier Model Benchmark</h3>
+                <h3>Model Strategy &amp; Cost Optimization</h3>
                 <div class="work-tags">
-                    <span class="work-tag">vLLM</span>
-                    <span class="work-tag">llama.cpp</span>
-                    <span class="work-tag">NVIDIA GPUs</span>
-                    <span class="work-tag">Evals</span>
+                    <span class="work-tag">Open-Weight Models</span>
+                    <span class="work-tag">GPU Inference</span>
+                    <span class="work-tag">Evaluation</span>
                 </div>
-                <p>16 recorded experiments serving open-weight models for production coding work. A hybrid setup finished a ticket in 28 minutes for $4.18, against 54 minutes and $4.26 for the all-frontier baseline. The remaining quality gap is documented, not hidden.</p>
+                <p>Evaluated self-hosted open-weight models against frontier models on real production workloads, giving leadership an evidence-based view of where each makes sense on cost, speed, and quality.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>NFL Quantitative Betting System</h3>
+                <h3>Enterprise Cloud Migration</h3>
+                <div class="work-tags">
+                    <span class="work-tag">AWS</span>
+                    <span class="work-tag">Infrastructure as Code</span>
+                    <span class="work-tag">Reliability</span>
+                </div>
+                <p>Led the migration of a production AI and automation platform between cloud providers, including live, business-critical services, with near-zero disruption to the teams relying on them.</p>
+            </div>
+
+            <div class="work-card animate-on-scroll">
+                <h3>Sports Analytics &amp; Predictive Modeling</h3>
                 <div class="work-tags">
                     <span class="work-tag">Quantitative Modeling</span>
-                    <span class="work-tag">PostgreSQL</span>
-                    <span class="work-tag">Backtesting</span>
                     <span class="work-tag">Automation</span>
+                    <span class="work-tag">Data Pipelines</span>
                 </div>
-                <p>A statistically validated betting model, proven by hand over a live test window (74 bets, 64.9% win rate, +25.6% ROI), then rebuilt as automated infrastructure with live data ingestion, backtesting, and alerting. Four hours a week of manual work now runs in minutes.</p>
+                <p>Developed a proprietary predictive modeling platform for professional sports markets, validated in live conditions and then rebuilt as fully automated infrastructure for data ingestion, backtesting, and alerting.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
                 <h3>Real-Time Market Data Infrastructure</h3>
                 <div class="work-tags">
-                    <span class="work-tag">Python</span>
-                    <span class="work-tag">WebSocket</span>
-                    <span class="work-tag">SQLite</span>
+                    <span class="work-tag">Streaming Data</span>
                     <span class="work-tag">Cloud</span>
+                    <span class="work-tag">Market Microstructure</span>
                 </div>
-                <p>Cloud-based pipeline capturing live prediction market microstructure from Polymarket. 650K+ rows, 13K+ trades collected. Early analysis surfacing potential alpha in tail-size trades and asymmetric position dynamics.</p>
+                <p>Built cloud infrastructure that captures and archives live prediction-market activity at scale, supporting research into trading behavior and market structure.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>Deep Learning Price Prediction</h3>
+                <h3>Machine Learning for Price Forecasting</h3>
                 <div class="work-tags">
-                    <span class="work-tag">Python</span>
-                    <span class="work-tag">TensorFlow</span>
-                    <span class="work-tag">Keras</span>
-                    <span class="work-tag">Optuna</span>
-                </div>
-                <p>LSTM-based deep learning model for t+1 Bitcoin price prediction using Fear and Greed Index as a feature, with hyperparameter tuning via Optuna. Full training, validation, and evaluation pipeline.</p>
-            </div>
-
-            <div class="work-card animate-on-scroll">
-                <h3>Neural Network Trading System</h3>
-                <div class="work-tags">
-                    <span class="work-tag">Python</span>
                     <span class="work-tag">Deep Learning</span>
-                    <span class="work-tag">Backtesting</span>
+                    <span class="work-tag">Time Series</span>
+                    <span class="work-tag">Model Evaluation</span>
                 </div>
-                <p>End-to-end neural network trading system with data preprocessing, model training, backtesting engine, and performance evaluation. Built for extensibility across multiple market regimes.</p>
+                <p>Designed and evaluated deep learning models for short-horizon price forecasting in digital asset markets, with a disciplined approach to validation and look-ahead bias.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>NFL Ticket Market Research</h3>
+                <h3>Secondary Ticket Market Research</h3>
                 <div class="work-tags">
-                    <span class="work-tag">Research</span>
+                    <span class="work-tag">Quantitative Research</span>
+                    <span class="work-tag">Pricing</span>
                     <span class="work-tag">Statistical Modeling</span>
-                    <span class="work-tag">Data Visualization</span>
                 </div>
-                <p>120-page quantitative research report on multi-season NFL ticket market dynamics. 1,000+ visualizations, probabilistic modeling across primary and secondary markets. Informed $1.1M+ in revenue-generating trading decisions.</p>
+                <p>Multi-season quantitative research into pricing dynamics across primary and secondary ticket markets. The findings informed trading decisions behind more than $1.1M in revenue.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>Implied Volatility Surface Models</h3>
+                <h3>Derivatives Risk Modeling</h3>
                 <div class="work-tags">
-                    <span class="work-tag">Python</span>
                     <span class="work-tag">Volatility Modeling</span>
                     <span class="work-tag">Derivatives</span>
+                    <span class="work-tag">Risk</span>
                 </div>
-                <p>Built implied volatility models across 15 commodity, currency, and index futures markets. Used for daily P&amp;L and derivatives book risk management at an institutional hedge fund.</p>
+                <p>Built volatility models spanning commodity, currency, and index futures markets, used for daily risk management of a derivatives book at an institutional hedge fund.</p>
             </div>
 
             <div class="work-card animate-on-scroll">
-                <h3>Crypto Lending Portfolio Analytics</h3>
+                <h3>Institutional Lending Analytics</h3>
                 <div class="work-tags">
                     <span class="work-tag">Financial Modeling</span>
-                    <span class="work-tag">Risk Analysis</span>
+                    <span class="work-tag">Credit Risk</span>
                     <span class="work-tag">Portfolio</span>
                 </div>
-                <p>Developed financial models for loan performance, counterparty exposure, and collateral adequacy to support institutional crypto lending operations. Contributed to scaling the portfolio from $60M to $180M.</p>
+                <p>Developed the financial models behind an institutional digital-asset lending business, covering loan performance, counterparty exposure, and collateral, as the portfolio grew from $60M to $180M.</p>
             </div>
 
         </div>
