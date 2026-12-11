@@ -5,11 +5,11 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Josh Bazzano</title>
-    <meta name="description" content="Portfolio of quantitative research, algorithmic trading, and machine learning projects by Josh Bazzano.">
+    <meta name="description" content="Projects by Josh Bazzano: AI agents and software factories, plus earlier quantitative research, trading systems, and machine learning work.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
     <style>
         /* Projects Page Specific Styles */
         .projects-hero {
@@ -118,6 +118,13 @@
             line-height: 1.6;
             margin-bottom: 1.25rem;
         }
+
+        .pcard .project-content { padding: 1.75rem; display: flex; flex-direction: column; height: 100%; }
+        .pcard p { flex: 1; }
+        .pcard-link { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; font-weight: 600; color: var(--accent-primary); text-decoration: none; }
+        .pcard-link:hover { text-decoration: underline; }
+        .pcard-private { font-size: 0.78rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; }
+        .projects-hero p a { color: var(--accent-primary); }
 
         .project-meta {
             display: flex;
@@ -240,7 +247,7 @@
             <li><a href="projects.html" class="nav-link">Projects</a></li>
             <li><a href="josh.html#education" class="nav-link">Education</a></li>
             <li><a href="josh.html#contact" class="nav-link">Contact</a></li>
-            <li><a href="index.html" class="btn btn-outline">&#8592; Bazzano Technologies</a></li>
+            <li><a href="https://bazzanotech.com" class="nav-link nav-link-ext">Bazzano Technologies &#8599;</a></li>
         </ul>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
             <div class="theme-toggle-knob">
@@ -257,401 +264,160 @@
 
     <!-- Projects Hero -->
     <section class="projects-hero">
-        <a href="index.html" class="back-link">
+        <a href="josh.html" class="back-link">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
             Back to Home
         </a>
-        <h1>All Projects</h1>
-        <p>A collection of quantitative research, algorithmic trading systems, machine learning models, and data analysis projects.</p>
+        <h1>Projects</h1>
+        <p>Things I build on my own time. My client work in AI agents and infrastructure is covered under <a href="josh.html#experience">experience</a>.</p>
 
         <div class="filter-tabs">
             <button class="filter-tab active" data-filter="all">All</button>
-            <button class="filter-tab" data-filter="ml">Machine Learning</button>
             <button class="filter-tab" data-filter="trading">Trading Systems</button>
-            <button class="filter-tab" data-filter="research">Research</button>
-            <button class="filter-tab" data-filter="data">Data Analysis</button>
+            <button class="filter-tab" data-filter="ai">AI &amp; Models</button>
+            <button class="filter-tab" data-filter="data">Data &amp; Infrastructure</button>
         </div>
     </section>
 
-    <!-- Featured Projects -->
     <div class="projects-section-title">
-        <h2>Featured Projects</h2>
+        <h2>Current</h2>
     </div>
 
     <div class="projects-page-grid">
-        <!-- ============================================
-             POLYMARKET TRADE COLLECTOR - FEATURED PROJECT
-             ============================================
-             Image: media/projects/polymarket.png
-             Recommended size: 800x500px
-
-             Links to update:
-             - GitHub: UPDATE_GITHUB_LINK_HERE
-             - Substack: UPDATE_SUBSTACK_LINK_HERE
-        ============================================ -->
-        <article class="project-card-large" data-category="data trading" style="grid-column: 1 / -1;">
-            <div class="project-image" style="position: relative;">
-                <!-- UNCOMMENT WHEN YOU ADD PROJECT IMAGE:
-                <img src="media/projects/polymarket.png" alt="Polymarket Trade Collector" style="width: 100%; height: 100%; object-fit: cover;">
-                -->
-                <!-- PLACEHOLDER - DELETE WHEN YOU ADD IMAGE -->
-                <div class="project-icon-large">
-                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                </div>
-                <!-- END PLACEHOLDER -->
-                <span style="position: absolute; top: 1rem; left: 1rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%); color: white; padding: 0.4rem 0.85rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Active Development</span>
-            </div>
+        <article class="project-card-large pcard" data-category="trading data" style="grid-column: 1 / -1;">
             <div class="project-content">
                 <div class="project-meta">
-                    <span class="project-status in-progress">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        In Progress
-                    </span>
-                    <span class="project-category">Data Pipeline / Market Microstructure</span>
+                    <span class="project-status in-progress">Active</span>
+                    <span class="project-category">Sports Markets</span>
                 </div>
-                <h3>Polymarket Trade Collector</h3>
-                <p>Cloud-based real-time data pipeline capturing prediction market microstructure from Polymarket via WebSocket. The system collects full order book depth and trade streams, currently amassing 650K+ rows and 13K+ trades with automated cloud-to-local replication and daily archival. Built to study market microstructure dynamics in prediction markets, with early analysis revealing potential alpha signals in tail-size trades and asymmetric Yes/No position dynamics.</p>
-                <p style="margin-top: 0.75rem; font-size: 0.9rem;">Key features include real-time WebSocket connection to Polymarket API, SQLite storage with automated syncing, structured data capture of bids/asks/trades, and cloud infrastructure for 24/7 collection with local backup. Future work includes statistical analysis of order flow patterns, visualization dashboards, and potential strategy development.</p>
+                <h3>Sports Betting Signal System</h3>
+                <p>A multi-sport signal pipeline for totals and spreads. It keeps a point-in-time log of model projections and market prices, prices every game with independent algorithms, alerts on signals worth acting on, and routes orders to betting exchanges. More than 300 bets placed across the 2025 and 2026 seasons, out of 3,000+ signals evaluated. A ten-season backtest showed the edge is speed, not prediction, so it is judged on closing line value.</p>
                 <div class="project-tags">
-                    <span>Python</span>
-                    <span>WebSocket</span>
-                    <span>SQLite</span>
-                    <span>Cloud Infrastructure</span>
-                    <span>Market Microstructure</span>
-                    <span>Data Pipeline</span>
-                    <span>Real-time Data</span>
-                    <span>Prediction Markets</span>
+                    <span>Python</span><span>PostgreSQL</span><span>Backtesting</span><span>Closing Line Value</span><span>Exchange APIs</span><span>Docker</span>
                 </div>
-                <div class="project-actions">
-                    <!-- ============================================
-                         UPDATE THESE LINKS:
-                         - GitHub: Your repository URL
-                         - Substack: Your article URL
-                    ============================================ -->
-                    <a href="#" target="_blank" class="btn btn-outline">
-                        <!-- TODO: Replace # with your GitHub repo URL -->
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                    <a href="#" target="_blank" class="btn btn-outline">
-                        <!-- TODO: Replace # with your Substack article URL -->
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v2H4zM4 8h16v2H4zM4 12h16l-8 10-8-10z"/></svg>
-                        Read Article
-                    </a>
-                </div>
+                <span class="pcard-private">Private repository</span>
             </div>
         </article>
 
-        <!-- ============================================
-             LSTM TRADING MODEL
-             ============================================
-             Image: media/projects/lstm-trading.png
-             GitHub: UPDATE_GITHUB_LINK_HERE
-        ============================================ -->
-        <article class="project-card-large" data-category="ml trading">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                </div>
-            </div>
+        <article class="project-card-large pcard" data-category="trading">
             <div class="project-content">
                 <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
+                    <span class="project-status in-progress">Active</span>
+                    <span class="project-category">Digital Assets</span>
+                </div>
+                <h3>Crypto Trend Lab</h3>
+                <p>Research into a mechanical trend-following strategy for Bitcoin and Ethereum, stress-tested for overfitting, fees, and realistic fills across nine years of data. A companion bot runs the strategy on a schedule in validation mode.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>Backtesting</span><span>Kraken API</span><span>Risk Management</span>
+                </div>
+                <span class="pcard-private">Private repository</span>
+            </div>
+        </article>
+
+        <article class="project-card-large pcard" data-category="ai">
+            <div class="project-content">
+                <div class="project-meta">
+                    <span class="project-status in-progress">Active</span>
+                    <span class="project-category">Open-Weight Models</span>
+                </div>
+                <h3>GPU Model Lab</h3>
+                <p>A personal lab for experiments with open-weight language models on rented GPUs: serving, quantization, and small-model training techniques, each run recorded so results can be compared.</p>
+                <div class="project-tags">
+                    <span>vLLM</span><span>llama.cpp</span><span>NVIDIA GPUs</span><span>Evaluation</span>
+                </div>
+                <span class="pcard-private">Private repository</span>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="projects-section-title">
+        <h2>Earlier Work</h2>
+    </div>
+
+    <div class="projects-page-grid">
+        <article class="project-card-large pcard" data-category="trading data" style="grid-column: 1 / -1;">
+            <div class="project-content">
+                <div class="project-meta">
+                    <span class="project-status completed">Complete</span>
+                    <span class="project-category">Prediction Markets</span>
+                </div>
+                <h3>Polymarket Copy Trader</h3>
+                <p>An automated bot that follows the trades of the top-ranked wallets on Polymarket. My most-starred open-source project, with more than 100 stars on GitHub.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>Polygon</span><span>Automation</span>
+                </div>
+                <a href="https://github.com/Joshbazz/polymarket_copy_trader" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View on GitHub</a>
+            </div>
+        </article>
+
+        <article class="project-card-large pcard" data-category="data trading">
+            <div class="project-content">
+                <div class="project-meta">
+                    <span class="project-status completed">Complete</span>
+                    <span class="project-category">Prediction Markets</span>
+                </div>
+                <h3>Prediction Market Data Collector</h3>
+                <p>A cloud pipeline that captured live order-book and trade data from Polymarket for research into market microstructure.</p>
+                <div class="project-tags">
+                    <span>Python</span><span>WebSocket</span><span>Cloud</span>
+                </div>
+                <span class="pcard-private">Private repository</span>
+            </div>
+        </article>
+
+        <article class="project-card-large pcard" data-category="ai trading">
+            <div class="project-content">
+                <div class="project-meta">
+                    <span class="project-status completed">Complete</span>
                     <span class="project-category">Machine Learning</span>
                 </div>
-                <h3>LSTM Algorithmic Trading Model</h3>
-                <p>Designed an LSTM-based deep learning model for t+1 Bitcoin price prediction using Fear and Greed Index data. Incorporates hyperparameter optimization via Optuna, comprehensive visualization, and robust performance analysis.</p>
+                <h3>Deep Learning Price Models</h3>
+                <p>Neural network models for short-horizon price forecasting in digital asset markets, with a full training, backtesting, and evaluation pipeline, and a write-up on removing look-ahead bias.</p>
                 <div class="project-tags">
-                    <span>Python</span>
-                    <span>TensorFlow</span>
-                    <span>Keras</span>
-                    <span>Optuna</span>
-                    <span>scikit-learn</span>
+                    <span>TensorFlow</span><span>Keras</span><span>Time Series</span>
                 </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                </div>
+                <a href="https://github.com/Joshbazz" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View on GitHub</a>
             </div>
         </article>
 
-        <!-- Neural Network Trading System -->
-        <article class="project-card-large" data-category="ml trading">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
-                </div>
-            </div>
+        <article class="project-card-large pcard" data-category="trading data">
             <div class="project-content">
                 <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Deep Learning</span>
-                </div>
-                <h3>Neural Network Trading System</h3>
-                <p>End-to-end neural network trading system covering data preprocessing, model training, backtesting, and performance evaluation. Demonstrates applied quantitative research capabilities in algorithmic trading.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>TensorFlow</span>
-                    <span>Keras</span>
-                    <span>Pandas</span>
-                    <span>NumPy</span>
-                    <span>Backtesting</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                </div>
-            </div>
-        </article>
-
-        <!-- NFL Market Analysis -->
-        <article class="project-card-large" data-category="research data">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Research</span>
-                </div>
-                <h3>NFL Ticket Market Analysis</h3>
-                <p>Comprehensive 120-page quantitative research report analyzing multi-season NFL ticket market behavior with probabilistic price capitulation modeling, historical trend analysis, and 1K+ generated data visualizations.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Statistical Modeling</span>
-                    <span>Data Visualization</span>
-                    <span>Research</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Report
-                    </a>
-                </div>
-            </div>
-        </article>
-    </div>
-
-    <!-- More Projects -->
-    <div class="projects-section-title">
-        <h2>Other Projects</h2>
-    </div>
-
-    <div class="projects-page-grid">
-        <!-- Volatility Modeling -->
-        <article class="project-card-large" data-category="trading data">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
+                    <span class="project-status completed">Complete</span>
                     <span class="project-category">Quantitative Finance</span>
                 </div>
-                <h3>Implied Volatility Models</h3>
-                <p>Developed historical implied volatility model charts for 15 commodity, currency, and index futures markets at Mt. Lucas Management. Provided quantitative tools supporting derivatives analysis and market monitoring.</p>
+                <h3>Portfolio Optimizer</h3>
+                <p>A portfolio optimization and suggestion tool, built as a group project.</p>
                 <div class="project-tags">
-                    <span>Excel VBA</span>
-                    <span>Volatility</span>
-                    <span>Derivatives</span>
-                    <span>Futures</span>
+                    <span>Python</span><span>Optimization</span>
                 </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Details
-                    </a>
-                </div>
+                <a href="https://github.com/Joshbazz/Portfolio-Optimizer" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View on GitHub</a>
             </div>
         </article>
 
-        <!-- Portfolio Optimization Tool -->
-        <article class="project-card-large" data-category="trading data">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20"/><path d="M12 2v20"/></svg>
-                </div>
-            </div>
+        <article class="project-card-large pcard" data-category="data">
             <div class="project-content">
                 <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Portfolio Management</span>
+                    <span class="project-status in-progress">Active</span>
+                    <span class="project-category">Web</span>
                 </div>
-                <h3>Portfolio Optimization Tool</h3>
-                <p>Interactive tool that constructs optimal investment portfolios based on user-defined risk tolerance and desired return profiles. Implements Modern Portfolio Theory to find the efficient frontier and recommend asset allocations.</p>
+                <h3>This Website</h3>
+                <p>The source for joshbazzano.com and bazzanotech.com. Hand-written HTML and CSS with no framework, served by Nginx from a single small cloud server.</p>
                 <div class="project-tags">
-                    <span>Python</span>
-                    <span>Pandas</span>
-                    <span>NumPy</span>
-                    <span>Plotly</span>
-                    <span>Streamlit</span>
+                    <span>HTML</span><span>CSS</span><span>Nginx</span><span>DigitalOcean</span>
                 </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                </div>
+                <a href="https://github.com/Joshbazz/personal-website" target="_blank" rel="noopener" class="pcard-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg> View on GitHub</a>
             </div>
         </article>
 
-        <!-- Lookahead Bias Study -->
-        <article class="project-card-large" data-category="research trading">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Research</span>
-                </div>
-                <h3>Lookahead Bias Research</h3>
-                <p>Research article on "Predicting the Future Without Cheating: Overcoming Lookahead Bias with the Window Method" - exploring best practices in backtesting trading strategies to avoid common pitfalls.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>Backtesting</span>
-                    <span>Research</span>
-                    <span>Technical Writing</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        Read Article
-                    </a>
-                </div>
-            </div>
-        </article>
-
-        <!-- Crypto Lending Analytics -->
-        <article class="project-card-large" data-category="data trading">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Crypto / DeFi</span>
-                </div>
-                <h3>Crypto Lending Analytics</h3>
-                <p>Financial models developed at TradeStation Crypto to assess loan performance, counterparty exposure, and collateral adequacy. Supported scaling institutional crypto lending portfolio from $60M to $180M.</p>
-                <div class="project-tags">
-                    <span>Financial Modeling</span>
-                    <span>Risk Analysis</span>
-                    <span>Crypto</span>
-                    <span>DeFi</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Details
-                    </a>
-                </div>
-            </div>
-        </article>
-
-        <!-- Ticket Market Data Pipeline -->
-        <article class="project-card-large" data-category="data">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status completed">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        Completed
-                    </span>
-                    <span class="project-category">Data Engineering</span>
-                </div>
-                <h3>Market Data Pipeline</h3>
-                <p>Automated data extraction and analysis pipeline for secondary ticket market research. Integrates multiple data sources including SEO analytics, demographic data, and social signals for demand forecasting.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>SQL</span>
-                    <span>Data Pipeline</span>
-                    <span>Automation</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                </div>
-            </div>
-        </article>
-
-        <!-- Pricing Strategy Tool -->
-        <article class="project-card-large" data-category="trading data">
-            <div class="project-image">
-                <div class="project-icon-large">
-                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                </div>
-            </div>
-            <div class="project-content">
-                <div class="project-meta">
-                    <span class="project-status in-progress">
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="6"/></svg>
-                        In Progress
-                    </span>
-                    <span class="project-category">Pricing</span>
-                </div>
-                <h3>Relative Value Pricing Engine</h3>
-                <p>Pricing strategy tool designed to enhance bid-offer decision quality in market-making operations. Assists with data model architecture, exploratory analysis, and automated strategy implementation.</p>
-                <div class="project-tags">
-                    <span>Python</span>
-                    <span>SQL</span>
-                    <span>Pricing</span>
-                    <span>Market Making</span>
-                </div>
-                <div class="project-actions">
-                    <a href="https://github.com/Joshbazz" target="_blank" class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                        View Code
-                    </a>
-                </div>
-            </div>
-        </article>
     </div>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
             <p>Designed & Built by Josh Bazzano</p>
-            <p class="footer-sub">Quantitative Analyst & Researcher</p>
+            <p class="footer-sub">AI Engineer</p>
         </div>
     </footer>
 

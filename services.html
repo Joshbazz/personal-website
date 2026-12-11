@@ -5,7 +5,7 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | Bazzano Technologies Inc</title>
-    <meta name="description" content="Data analytics, algorithmic systems, custom software, and AI/ML consulting services from Bazzano Technologies Inc.">
+    <meta name="description" content="AI agents, AI infrastructure and evaluation, data engineering, quantitative systems, and custom software from Bazzano Technologies Inc, an AI engineering consultancy in New York.">
     <meta property="og:title" content="Services | Bazzano Technologies Inc">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
             <li><a href="work.html" class="nav-link">Work</a></li>
             <li><a href="about.html" class="nav-link">About</a></li>
             <li><a href="contact.html" class="nav-link">Contact</a></li>
-            <li><a href="josh.html" class="nav-link" style="font-size:0.82rem;">Portfolio</a></li>
+            <li><a href="https://joshbazzano.com" class="nav-link" style="font-size:0.82rem;">Founder</a></li>
             <li><a href="https://calendly.com/josh-bazzanotech/30min" target="_blank" class="btn btn-primary" style="font-size:0.82rem;padding:0.5rem 1rem;">Book a Call</a></li>
         </ul>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
@@ -49,49 +49,85 @@
     <div class="page-hero">
         <span class="section-label">What we offer</span>
         <h1>Services</h1>
-        <p>Five core practice areas, each built around delivering measurable outcomes&mdash;not billable hours.</p>
+        <p>Five practice areas. AI engineering leads; data, quantitative, and software work support it. Every engagement is measured against a baseline taken before we start.</p>
     </div>
 
     <!-- Services Detail -->
     <div class="section" style="padding-top:1rem;">
         <div class="service-detail-grid">
 
-            <!-- 1. Website Design & Development -->
-            <div class="service-detail-card animate-on-scroll" id="web-design">
+            <!-- 1. AI Agents -->
+            <div class="service-detail-card animate-on-scroll" id="ai-agents">
                 <div class="service-detail-header">
                     <div class="service-detail-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M22 2 11 13"/><path d="m15 2 7 0 0 7"/></svg>
                     </div>
                     <div>
-                        <h2>Website Design &amp; Development</h2>
-                        <span class="service-for">For businesses and professionals who need a custom web presence.</span>
+                        <h2>AI Agents &amp; Workflow Automation</h2>
+                        <span class="service-for">For teams with manual, judgment-heavy work that software alone has not removed.</span>
                     </div>
                 </div>
 
                 <p class="service-description">
-                    We design and build websites from scratch&mdash;no templates, no page builders, no WordPress. Every site is hand-coded, responsive, and deployed to production. You get a site that looks exactly how you want it, loads fast, and is built to last.
+                    We build agents that do real work inside your business and keep working after the demo. That means the unglamorous parts too: connecting to your systems of record, grounding answers in your own procedures, routing between models, and putting a person in the loop wherever a mistake would cost you.
                 </p>
 
                 <div class="service-deliverables">
-                    <span class="deliverable-item">Custom responsive website design &amp; development</span>
-                    <span class="deliverable-item">Brand-aligned visual identity &amp; layout</span>
-                    <span class="deliverable-item">SEO-optimized pages &amp; metadata</span>
-                    <span class="deliverable-item">Domain setup, SSL, &amp; hosting deployment</span>
-                    <span class="deliverable-item">CMS integration when needed</span>
-                    <span class="deliverable-item">Ongoing maintenance &amp; content updates</span>
+                    <span class="deliverable-item">Production AI agents on the Claude API and other LLMs</span>
+                    <span class="deliverable-item">Tool calling, MCP servers &amp; multi-agent orchestration</span>
+                    <span class="deliverable-item">Text-to-SQL over your warehouse (PostgreSQL, Snowflake)</span>
+                    <span class="deliverable-item">Retrieval (RAG) grounded in your own procedures</span>
+                    <span class="deliverable-item">Human-in-the-loop approval in Slack or your own tools</span>
+                    <span class="deliverable-item">Browser and back-office workflow automation</span>
                 </div>
 
-                <p class="best-for"><strong>Best for:</strong> professionals, small businesses, and creative portfolios that need a polished, custom web presence without the overhead of a design agency.</p>
+                <div class="service-proof">
+                    <strong>Proof point:</strong> For a live-event market maker, put AI agents into daily use across risk and operations, and automated back-office workflows for a team carrying about <strong>800 hours a month</strong> of manual work.
+                </div>
+
+                <p class="best-for"><strong>Best for:</strong> operations, risk, finance, and revenue teams carrying repetitive work that still needs judgment.</p>
             </div>
 
-            <!-- 2. Data & Analytics -->
+            <!-- 2. AI Infrastructure & Evaluation -->
+            <div class="service-detail-card animate-on-scroll" id="ai-infrastructure">
+                <div class="service-detail-header">
+                    <div class="service-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <div>
+                        <h2>AI Infrastructure &amp; Evaluation</h2>
+                        <span class="service-for">For teams that have an AI prototype and need it to be dependable.</span>
+                    </div>
+                </div>
+
+                <p class="service-description">
+                    Most AI projects stall between a working demo and something the business can rely on. We build the layer that closes that gap: evaluation that tells you whether a change made things better, tracing that shows what an agent did and why, controls that satisfy a security review, and infrastructure that is cheap to run.
+                </p>
+
+                <div class="service-deliverables">
+                    <span class="deliverable-item">LLM evaluation: golden queries, holdout checks, verifier models</span>
+                    <span class="deliverable-item">Tracing and monitoring with OpenTelemetry</span>
+                    <span class="deliverable-item">Guardrails, access control, audit logging &amp; approval gates</span>
+                    <span class="deliverable-item">AWS infrastructure as code (Terraform, Terragrunt, ECS, Lambda)</span>
+                    <span class="deliverable-item">Agentic software delivery: AI coding agents in CI/CD</span>
+                    <span class="deliverable-item">Open-weight model serving on GPUs (vLLM, llama.cpp)</span>
+                </div>
+
+                <div class="service-proof">
+                    <strong>Proof point:</strong> Built an AI-driven delivery pipeline now shipping to production daily, and migrated a live, business-critical AI platform between cloud providers with near-zero downtime.
+                </div>
+
+                <p class="best-for"><strong>Best for:</strong> companies moving AI from pilot to production, and engineering teams adopting AI coding agents.</p>
+            </div>
+
+            <!-- 3. Data & Analytics -->
             <div class="service-detail-card animate-on-scroll" id="data-analytics">
                 <div class="service-detail-header">
                     <div class="service-detail-icon">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
                     </div>
                     <div>
-                        <h2>Data &amp; Analytics Consulting</h2>
+                        <h2>Data &amp; Analytics Engineering</h2>
                         <span class="service-for">For companies that have data but aren&rsquo;t getting value from it.</span>
                     </div>
                 </div>
@@ -103,7 +139,7 @@
                 <div class="service-deliverables">
                     <span class="deliverable-item">Exploratory data analysis &amp; insight generation</span>
                     <span class="deliverable-item">Dashboard &amp; reporting infrastructure</span>
-                    <span class="deliverable-item">SQL/Python-based data pipeline design</span>
+                    <span class="deliverable-item">Data pipelines in SQL and Python (Snowflake, PostgreSQL, Dagster, dbt)</span>
                     <span class="deliverable-item">Statistical modeling &amp; forecasting</span>
                     <span class="deliverable-item">Data quality audits &amp; remediation</span>
                     <span class="deliverable-item">KPI framework design</span>
@@ -112,7 +148,7 @@
                 <p class="best-for"><strong>Best for:</strong> companies drowning in data but lacking the infrastructure or expertise to use it.</p>
             </div>
 
-            <!-- 3. Algorithmic Systems -->
+            <!-- 4. Algorithmic Systems -->
             <div class="service-detail-card animate-on-scroll" id="algorithmic-systems">
                 <div class="service-detail-header">
                     <div class="service-detail-icon">
@@ -138,66 +174,38 @@
                 </div>
 
                 <div class="service-proof">
-                    <strong>Proof point:</strong> Built a live NFL betting model achieving a <strong>64.9% win rate</strong> and <strong>+25.6% ROI</strong> over a statistically significant 74-bet live test window, then rebuilt it as fully automated infrastructure&mdash;from 4 hours/week manual work to minutes.
+                    <strong>Proof point:</strong> Developed a proprietary sports-market model, validated it in live conditions before committing capital, then rebuilt it as fully automated infrastructure.
                 </div>
 
                 <p class="best-for"><strong>Best for:</strong> trading firms, hedge funds, fintech companies, or sports analytics teams needing quant infrastructure.</p>
             </div>
 
-            <!-- 4. Custom Software -->
+            <!-- 5. Custom Software & Web -->
             <div class="service-detail-card animate-on-scroll" id="custom-software">
                 <div class="service-detail-header">
                     <div class="service-detail-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
                     </div>
                     <div>
-                        <h2>Custom Software &amp; Automation</h2>
-                        <span class="service-for">For businesses with repetitive manual processes or custom tooling needs.</span>
+                        <h2>Custom Software &amp; Web</h2>
+                        <span class="service-for">For businesses that need a specific tool, integration, or web presence built properly.</span>
                     </div>
                 </div>
 
                 <p class="service-description">
-                    Off-the-shelf software doesn't fit every workflow. We build custom tools, scripts, and systems that do exactly what you need—no more, no less. Our focus is reliability, maintainability, and handoffs that don't require us to be on-call forever.
+                    Not every problem needs an agent. We also build conventional software: internal tools, integrations, dashboards, and hand-coded websites. The same standards apply: reliable, maintainable, and handed over so you are not dependent on us.
                 </p>
 
                 <div class="service-deliverables">
-                    <span class="deliverable-item">End-to-end tool development (Python, web apps)</span>
-                    <span class="deliverable-item">Workflow automation &amp; scripting</span>
-                    <span class="deliverable-item">Data pipeline construction &amp; maintenance</span>
+                    <span class="deliverable-item">Internal tools &amp; web applications (Python, FastAPI, React)</span>
                     <span class="deliverable-item">API integration &amp; real-time data systems</span>
-                    <span class="deliverable-item">Internal tooling &amp; dashboards</span>
+                    <span class="deliverable-item">Workflow automation &amp; scripting</span>
+                    <span class="deliverable-item">Custom websites, designed, coded &amp; deployed</span>
+                    <span class="deliverable-item">Hosting, domains, SSL &amp; deployment</span>
                     <span class="deliverable-item">Process documentation &amp; handoff</span>
                 </div>
 
-                <p class="best-for"><strong>Best for:</strong> businesses with repetitive manual processes, one-off tooling needs, or internal teams that need better infrastructure.</p>
-            </div>
-
-            <!-- 5. AI & ML -->
-            <div class="service-detail-card animate-on-scroll" id="ai-ml">
-                <div class="service-detail-header">
-                    <div class="service-detail-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M22 2 11 13"/><path d="m15 2 7 0 0 7"/></svg>
-                    </div>
-                    <div>
-                        <h2>AI &amp; Machine Learning Integration</h2>
-                        <span class="service-for">For companies exploring AI but unsure where to start.</span>
-                    </div>
-                </div>
-
-                <p class="service-description">
-                    AI isn't magic. It's a set of tools that work well on specific problems, poorly on others, and require real engineering to deploy reliably. We cut through the hype and build AI systems that are grounded in your actual data and your actual problem&mdash;not a demo environment.
-                </p>
-
-                <div class="service-deliverables">
-                    <span class="deliverable-item">Predictive model development (LSTM, XGBoost, neural nets)</span>
-                    <span class="deliverable-item">LLM integration &amp; prompt engineering</span>
-                    <span class="deliverable-item">Model evaluation, tuning &amp; deployment</span>
-                    <span class="deliverable-item">AI-powered decision support tools</span>
-                    <span class="deliverable-item">Feature engineering &amp; data preparation</span>
-                    <span class="deliverable-item">Model monitoring &amp; performance tracking</span>
-                </div>
-
-                <p class="best-for"><strong>Best for:</strong> companies exploring AI but unsure where to start, or teams that have experimented with AI but haven&rsquo;t been able to put it into production.</p>
+                <p class="best-for"><strong>Best for:</strong> businesses with one-off tooling needs, or professionals and small firms that need a custom site.</p>
             </div>
 
         </div>
@@ -213,6 +221,10 @@
 
         <div class="engagement-grid">
             <div class="engagement-card animate-on-scroll">
+                <h3>Embedded</h3>
+                <p>We work inside your team as forward deployed engineers: your tools, your stand-ups, your production systems. Best when the problem is still being defined.</p>
+            </div>
+            <div class="engagement-card animate-on-scroll">
                 <h3>Retainer</h3>
                 <p>Ongoing support at a fixed monthly rate. Best for continuous needs, regular analysis, or embedded technical partnership.</p>
             </div>
@@ -222,7 +234,7 @@
             </div>
             <div class="engagement-card animate-on-scroll">
                 <h3>Advisory / Fractional</h3>
-                <p>Strategic technical input without a full-time commitment. Good for early-stage teams that need senior quant or data expertise.</p>
+                <p>Strategic technical input without a full-time commitment. Good for early-stage teams that need senior AI, data, or quant expertise.</p>
             </div>
         </div>
     </div>
@@ -249,6 +261,9 @@
                     <a href="work.html">Work</a>
                     <a href="about.html">About</a>
                     <a href="contact.html">Contact</a>
+                    <a href="https://joshbazzano.com">Founder</a>
+                    <a href="https://www.linkedin.com/in/josh-bazzano/" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://github.com/Joshbazz" target="_blank" rel="noopener">GitHub</a>
                 </nav>
             </div>
             <div class="footer-bottom">
